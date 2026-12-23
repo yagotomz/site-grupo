@@ -1,0 +1,93 @@
+[
+  {
+    "objectID": "publicaçoes.html",
+    "href": "publicaçoes.html",
+    "title": "Publicações",
+    "section": "",
+    "text": "Autor A, Autor B (2026). Título do artigo. Nome da Revista. DOI"
+  },
+  {
+    "objectID": "publicaçoes.html#section",
+    "href": "publicaçoes.html#section",
+    "title": "Publicações",
+    "section": "",
+    "text": "Autor A, Autor B (2026). Título do artigo. Nome da Revista. DOI"
+  },
+  {
+    "objectID": "publicaçoes.html#section-1",
+    "href": "publicaçoes.html#section-1",
+    "title": "Publicações",
+    "section": "2025",
+    "text": "2025\n\nAutor A, Autor C (2025). Título do artigo. Nome da Revista. DOI"
+  },
+  {
+    "objectID": "galeria.html",
+    "href": "galeria.html",
+    "title": "Galeria e Eventos",
+    "section": "",
+    "text": "Dezembro/2026 – Congresso Brasileiro de Microbiologia: Apresentação de trabalhos da equipe em Campinas.\nOutubro/2026 – Workshop Interno: Treinamento de bioinformática e análise de dados ômicos."
+  },
+  {
+    "objectID": "galeria.html#eventos-recentes",
+    "href": "galeria.html#eventos-recentes",
+    "title": "Galeria e Eventos",
+    "section": "",
+    "text": "Dezembro/2026 – Congresso Brasileiro de Microbiologia: Apresentação de trabalhos da equipe em Campinas.\nOutubro/2026 – Workshop Interno: Treinamento de bioinformática e análise de dados ômicos."
+  },
+  {
+    "objectID": "galeria.html#fotos-da-equipe",
+    "href": "galeria.html#fotos-da-equipe",
+    "title": "Galeria e Eventos",
+    "section": "Fotos da Equipe",
+    "text": "Fotos da Equipe\n\n\n\n\n\n\nEquipe no laboratório em 2026\n\n\n\n\n\n\n\nExpedição de coleta em campo"
+  },
+  {
+    "objectID": "equipe.html",
+    "href": "equipe.html",
+    "title": "Nossa Equipe",
+    "section": "",
+    "text": "Prof. Dr. Clelton Aparecido dos Santos\nCoordenador do Grupo\nLattes | Scholar"
+  },
+  {
+    "objectID": "equipe.html#coordenação",
+    "href": "equipe.html#coordenação",
+    "title": "Nossa Equipe",
+    "section": "",
+    "text": "Prof. Dr. Clelton Aparecido dos Santos\nCoordenador do Grupo\nLattes | Scholar"
+  },
+  {
+    "objectID": "equipe.html#pós-graduação",
+    "href": "equipe.html#pós-graduação",
+    "title": "Nossa Equipe",
+    "section": "Pós-Graduação",
+    "text": "Pós-Graduação\n\n\n\n\nYago Tomaz\nDoutorado – Bioquímica com enfâse em Bioinformática\nLattes | Scholar\n\n\n\nNome do Aluno 2\nMestrado – Ecologia Microbiana\nLattes | Scholar\n\n\n\nNome do Aluno 3\nMestrado – Metagenômica\nLattes"
+  },
+  {
+    "objectID": "equipe.html#iniciação-científica",
+    "href": "equipe.html#iniciação-científica",
+    "title": "Nossa Equipe",
+    "section": "Iniciação Científica",
+    "text": "Iniciação Científica\n\n\n\n\nNome do Aluno 1\nDoutorado – Bioinformática\nLattes | CV\n\n\n\nNome do Aluno 2\nMestrado – Ecologia Microbiana\nLattes | Scholar\n\n\n\nNome do Aluno 3\nMestrado – Metagenômica\nLattes"
+  },
+  {
+    "objectID": "index.html#sobre-nós",
+    "href": "index.html#sobre-nós",
+    "title": "Grupo de Pesquisa em [Sua Área]",
+    "section": "Sobre Nós",
+    "text": "Sobre Nós\nSomos um grupo dedicado ao estudo de ecologia microbiana e bioinformática. Nossa missão é investigar…"
+  },
+  {
+    "objectID": "index.html#linhas-de-pesquisa",
+    "href": "index.html#linhas-de-pesquisa",
+    "title": "Grupo de Pesquisa em [Sua Área]",
+    "section": "Linhas de Pesquisa",
+    "text": "Linhas de Pesquisa\n\nLinha 1: Descrição breve do tema.\nLinha 2: Descrição breve do tema."
+  },
+  {
+    "objectID": "index.html#contato",
+    "href": "index.html#contato",
+    "title": "Grupo de Pesquisa em [Sua Área]",
+    "section": "Contato",
+    "text": "Contato\n\nE-mail: contato@seugrupo.br\nLocalização: Instituto de Biologia, Sala 10"
+  }
+]
