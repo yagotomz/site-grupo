@@ -1,0 +1,9 @@
+---                                                    
+title: "Publicações"                                    
+---                                                     
+
+## 2026                                                 
+* Autor A, **Autor B** (2026). Título do artigo. *Nome da Revista*. [DOI](https://doi.org...) 
+
+## 2025                                                
+* **Autor A**, Autor C (2025). Título do artigo. *Nome da Revista*. [DOI](https://doi.org...) 

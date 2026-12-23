@@ -1,0 +1,21 @@
+project:
+  type: website          # Define que o projeto é um site completo
+  output-dir: docs       # Salva o site pronto na pasta 'docs' (facilita muito no GitHub)
+
+website:
+  title: "Nome do Seu Grupo" # Título que aparece no canto superior esquerdo
+  navbar:                    # Configura o menu superior
+    left:                    # Itens alinhados à esquerda do menu
+      - href: index.qmd      # Arquivo vinculado ao botão
+        text: Início         # Nome que aparece no botão
+      - href: equipe.qmd
+        text: Equipe
+      - href: publicacoes.qmd
+        text: Publicações
+      - href: galeria.qmd           # Aponta o quarto botão do menu para o novo arquivo de galeria
+        text: Galeria               # Define o nome "Galeria" que aparecerá na barra superior
+
+format:
+  html:
+    theme: cosmo             # Tema visual (outras opções: flatly, litera, darkly)
+    toc: true                # Cria um índice lateral automático nas páginas

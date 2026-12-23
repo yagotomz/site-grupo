@@ -1,0 +1,16 @@
+---                                                                 
+title: "Galeria e Eventos"                                          
+---                                                                 
+
+## Eventos Recentes                                                 
+* **Dezembro/2026 – Congresso Brasileiro de Microbiologia:** Apresentação de trabalhos da equipe em Campinas. 
+* **Outubro/2026 – Workshop Interno:** Treinamento de bioinformática e análise de dados ômicos.            
+
+## Fotos da Equipe                                                  
+::: {layout-ncol=2}                                                 
+
+![Equipe no laboratório em 2026](images/foto-lab-2026.jpg)          
+
+![Expedição de coleta em campo](images/coleta-campo.jpg)            
+
+:::                                                                 

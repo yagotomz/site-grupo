@@ -1,0 +1,17 @@
+---
+title: "Grupo de Pesquisa em [Sua Área]"
+subtitle: "Departamento de Ciências Biomolecurares / Universidade de São Paulo"
+---
+
+![](images/logo.png){width=200px}
+
+## Sobre Nós
+Somos um grupo dedicado ao estudo de **ecologia microbiana e bioinformática**. Nossa missão é investigar...
+
+## Linhas de Pesquisa
+* **Linha 1:** Descrição breve do tema.
+* **Linha 2:** Descrição breve do tema.
+
+## Contato
+* **E-mail:** contato@seugrupo.br
+* **Localização:** Instituto de Biologia, Sala 10

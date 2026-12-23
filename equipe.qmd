@@ -1,0 +1,77 @@
+---
+title: "Nossa Equipe"
+---
+
+## Coordenação
+
+::: {layout-ncol=3}
+
+::: {}
+![](images/equipe/coordenador_clelton.jpg){width=180px}
+
+**Prof. Dr. Clelton Aparecido dos Santos**  
+Coordenador do Grupo  
+[Lattes](http://lattes.cnpq.br/6378005437796212) | [Scholar](https://scholar.google.com/citations?user=5-I8L90AAAAJ&hl=pt-BR)
+:::
+
+:::
+
+## Pós-Graduação
+
+::: {layout-ncol=3}
+
+::: {}
+![](images/equipe/aluno1.jpg){width=180px}
+
+**Yago Tomaz**  
+Doutorado – Bioquímica com enfâse em Bioinformática  
+[Lattes](http://cnpq.br) | [Scholar](https://scholar.google.com/citations?user=mRVBcDkAAAAJ&hl=pt-BR)
+:::
+
+::: {}
+![](images/equipe/aluno2.jpg){width=180px}
+
+**Nome do Aluno 2**  
+Mestrado – Ecologia Microbiana  
+[Lattes](http://cnpq.br) | [Scholar](https://google.com)
+:::
+
+::: {}
+![](images/equipe/aluno3.jpg){width=180px}
+
+**Nome do Aluno 3**  
+Mestrado – Metagenômica  
+[Lattes](http://cnpq.br)
+:::
+
+:::
+
+## Iniciação Científica
+
+::: {layout-ncol=3}
+
+::: {}
+![](images/equipe/aluno1.jpg){width=180px}
+
+**Nome do Aluno 1**  
+Doutorado – Bioinformática  
+[Lattes](http://cnpq.br) | [CV](arquivos/cv-aluno1.pdf)
+:::
+
+::: {}
+![](images/equipe/aluno2.jpg){width=180px}
+
+**Nome do Aluno 2**  
+Mestrado – Ecologia Microbiana  
+[Lattes](http://cnpq.br) | [Scholar](https://google.com)
+:::
+
+::: {}
+![](images/equipe/aluno3.jpg){width=180px}
+
+**Nome do Aluno 3**  
+Mestrado – Metagenômica  
+[Lattes](http://cnpq.br)
+:::
+
+:::
